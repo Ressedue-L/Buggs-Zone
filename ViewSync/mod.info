@@ -1,0 +1,8 @@
+name=Buggs ViewSync - Viewpoint PiP Compatibility
+id=BuggsViewSync
+versionMin=42.23
+versionMax=42.23
+require=\ZombieBuddy,\Viewpoint,\ProjectViewpointADS
+description=Unofficial client rendering and world-menu compatibility for Viewpoint 0.1.7.2 and Recoil & ADS 1.9.1. Enable after both and restart.
+javaJarFile=media/java/client/BuggsViewSync.jar
+javaPkgName=buggs.sync

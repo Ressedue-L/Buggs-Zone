@@ -1,0 +1,12 @@
+version=1
+id=3857428516
+title=Buggs Zone - Nine Factions for Project A-Life
+description=A community-made multiplayer roster inspired by the Zone, set in Knox County. Meet eighteen original residents across nine factions, from research teams and independent guides to rival patrols.
+description=
+description=Requires Project A-Life (3803984183) and its official Voices add-on (3839386402). Load both first. Built for Build 42.23 and A-Life 1.5.6. Server-side Creator import runs on server startup. No client-side Java required by this item.
+description=
+description=Back up your world and Creator data first. The roster persists in Creator. Disabling the mod stops imports but does not delete your edits. Remove unwanted entries through Creator. The add-on skips import if it finds its existing IDs.
+description=
+description=Original Lua only. No third-party assets, audio or game files included. Unofficial fan project.
+tags=Build 42;Multiplayer
+visibility=unlisted

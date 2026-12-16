@@ -1,0 +1,6 @@
+name=Buggs Zone - Nine Factions
+id=BuggsZone
+require=\ProjectALifeNPCs,\ProjectALifeTeamVoices
+versionMin=42.23
+versionMax=42.23
+description=Multiplayer Creator starter roster. Adds nine factions and eighteen residents to the A-Life server on first launch. Existing Zone records are preserved.
